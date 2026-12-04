@@ -127,7 +127,7 @@ Modelo L(p) = −35p² + 298,5p − 406, com 1,5 ≤ p ≤ 6,5, representando o 
 
 ## Vídeo de demonstração
 
-[Link do vídeo no YouTube — não listado]
+Vídeos (YouTube, não listados): [Parte 1](https://youtu.be/6gE17DYjLYs) · [Parte 2](https://youtu.be/yZ86Z-Tfa6E). O código-fonte do simulador (`chargegrid_sprint3_corrigido.c`) está no repositório [1CCR_3Sprint_Data_Structures_and_Algorithms](https://github.com/Enz0Silva/1CCR_3Sprint_Data_Structures_and_Algorithms).
 
 ## Entregáveis desta sprint
 
